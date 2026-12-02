@@ -1,0 +1,13 @@
+# Python environment (huge, everyone makes their own)
+venv/
+__pycache__/
+*.pyc
+
+# Notebook auto-saves
+.ipynb_checkpoints/
+
+# Gradio's temp folder
+.gradio/
+
+# Original photos (may contain hidden metadata). Only the cleaned versions get uploaded.
+adversarial-attacks-pytorch/cat.jpg
