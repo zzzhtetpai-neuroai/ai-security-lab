@@ -11,3 +11,4 @@ __pycache__/
 
 # Original photos (may contain hidden metadata). Only the cleaned versions get uploaded.
 adversarial-attacks-pytorch/cat.jpg
+agent-prompt-injection/workspace/

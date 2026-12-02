@@ -3,3 +3,4 @@ torchvision
 matplotlib
 jupyter
 gradio
+ollama
